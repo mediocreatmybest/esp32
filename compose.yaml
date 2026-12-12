@@ -3,7 +3,7 @@ name: esp32-development
 
 services:
   esphome:
-    image: esphome/esphome:2026.11.1
+    image: esphome/esphome:2026.11.2
     init: true
     working_dir: /config
     command:
